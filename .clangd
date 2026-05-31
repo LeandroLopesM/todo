@@ -1,0 +1,4 @@
+CompileFlags:
+    Add: [
+        "-IC:/Users/Leandro/cd/todo/lib/CPPConsole/include"
+    ]
